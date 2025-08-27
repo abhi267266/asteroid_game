@@ -9,5 +9,5 @@ class Asteroid(CircleShape):
         self.position += (self.velocity * dt)
 
     def draw(self, screen):
-        pygame.draw.circle(screen, "white", self.position, self.radius, width=2)
+        pygame.draw.circle(screen, "white", self.position, self.radius, 2)
 
